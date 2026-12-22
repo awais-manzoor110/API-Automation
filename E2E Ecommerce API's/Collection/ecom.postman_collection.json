@@ -26,7 +26,7 @@
 				"header": [],
 				"body": {
 					"mode": "raw",
-					"raw": "{\r\n    \"userEmail\": \"qa@api.com\",\r\n    \"userPassword\": \"Qa12345678\"\r\n}",
+					"raw": "{\r\n    \"userEmail\": \"{{userEmail}}\",\r\n    \"userPassword\": \"{{userPassword}}\"\r\n}",
 					"options": {
 						"raw": {
 							"language": "json"
